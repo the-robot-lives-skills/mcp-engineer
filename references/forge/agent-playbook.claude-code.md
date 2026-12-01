@@ -149,7 +149,6 @@ steps:
      d. Include error handling and degradation rules
   3. Generate self-audit prompt from assets/self-audit-prompt-template.md
      a. Populate with published tool schemas and test scenarios
-  4. Generate NPL three-tier catalog
      a. Tier 1: meta-tools (registered with MCP)
      b. Tier 2: published tools (hidden, callable via ToolCall)
      c. Tier 3: roadmap stubs (if user provided future tool ideas)

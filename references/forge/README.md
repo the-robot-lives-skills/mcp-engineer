@@ -8,7 +8,7 @@ MCP Forge generates complete, runnable project scaffolds across three tiers of m
 
 - **Phase 1 -- Quick Scaffold.** A working MCP server in under 30 minutes. Stdio transport, 2-5 tools, smoke tests, zero infrastructure. Good enough to test with Claude Desktop.
 - **Phase 2 -- Production Scaffold.** Hardened server with Streamable HTTP transport, structured logging, rate limiting, Docker packaging, CI/CD pipeline, unit and integration tests. Ready for deployment.
-- **Phase 3 -- Virtual MCP.** An agent-based composition layer that presents a unified tool interface over multiple backing MCP servers. Includes version contracts, self-audit, and the NPL three-tier discovery pattern.
+- **Phase 3 -- Virtual MCP.** An agent-based composition layer that presents a unified tool interface over multiple backing MCP servers. Includes version contracts and self-audit.
 
 > For spec design before scaffolding, see the [architect playbook](../architect/).
 
@@ -75,7 +75,6 @@ A Virtual MCP is not a traditional server. It is an **agent** that:
 Implementation details: `./virtual-mcp-implementation.md`
 Versioning: `./virtual-mcp-versioning.md`
 Self-audit: `./virtual-mcp-self-audit.md`
-NPL three-tier pattern: `./npl-three-tier-integration.md`
 
 ## Language Selection Matrix
 
@@ -131,7 +130,6 @@ NPL three-tier pattern: `./npl-three-tier-integration.md`
 | Virtual MCP implementation | `./virtual-mcp-implementation.md` |
 | Virtual MCP self-audit | `./virtual-mcp-self-audit.md` |
 | Virtual MCP versioning | `./virtual-mcp-versioning.md` |
-| NPL three-tier integration | `./npl-three-tier-integration.md` |
 | Worked example: Stripe MCP | `./worked-example-stripe-mcp.md` |
 | Worked example: Virtual DevOps | `./worked-example-virtual-devops.md` |
 
@@ -160,7 +158,6 @@ NPL three-tier pattern: `./npl-three-tier-integration.md`
 - [virtual-mcp-implementation.md](./virtual-mcp-implementation.md) -- Phase 3 Virtual MCP implementation guide. Read when building agent-based tool composition.
 - [virtual-mcp-self-audit.md](./virtual-mcp-self-audit.md) -- Self-audit system for Virtual MCP drift detection. Read when setting up automated verification.
 - [virtual-mcp-versioning.md](./virtual-mcp-versioning.md) -- Semantic versioning and contracts for Virtual MCP interfaces. Read when managing tool interface evolution.
-- [npl-three-tier-integration.md](./npl-three-tier-integration.md) -- NPL three-tier tool discovery architecture. Read when implementing tiered tool visibility.
 - [worked-example-stripe-mcp.md](./worked-example-stripe-mcp.md) -- End-to-end Stripe payments MCP server from spec to production.
 - [worked-example-virtual-devops.md](./worked-example-virtual-devops.md) -- End-to-end Virtual MCP composing kubectl, Docker, and GitHub Actions.
 

@@ -27,7 +27,6 @@ Each version of the Virtual MCP has a frozen contract document.
 ## Metadata
 - **Version:** 1.0
 - **Effective Date:** 2026-05-01
-- **Author:** Keith Brings
 - **Status:** Active
 
 ## Backward Compatibility
